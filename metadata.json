@@ -1,0 +1,6 @@
+{
+  "name": "Método Vida Plena",
+  "description": "Página de vendas de alta conversão para o produto Método Vida Plena — Como reduzir os efeitos das doenças crônicas",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
